@@ -1,1 +1,0 @@
-This is a test page to try out the Wiki feature
