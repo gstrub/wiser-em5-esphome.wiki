@@ -15,5 +15,6 @@ Improper handling or connection can result in severe injury or death.
 
 (Image source: EER22000 installation sheet)
 
-EER22000 installation instructions (in French)
+# References
+* EER22000 installation sheet: 
 https://download.schneider-electric.com/files?p_enDocType=Instruction+sheet&p_File_Name=HRB67460-02.pdf&p_Doc_Ref=HRB67460
